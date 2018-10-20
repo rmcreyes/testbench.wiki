@@ -1,1 +1,1 @@
-Welcome to the cpen321-project wiki!
+Please refer to the wikis listed here when implementing something architecture relevant to ensure that the project remains coherent.
