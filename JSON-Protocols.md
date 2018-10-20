@@ -1,7 +1,7 @@
 ### Queuing up for a game  
 When the player wants to queue up for a game, the client must emit an event called `queue_for_game` which sends a JSON message with the following structure: 
    
-`{"name": "Johnny", "course": "CPEN321", "rank": 5, "profile_pic_uri" : "xxxxxxxxxxx"}`  
+`{"username": "Johnny", "course": "CPEN321", "rank": 5, "profile_pic_uri" : "xxxxxxxxxxx"}`  
   
 where the `player_id` is `p_xxxxxxxxxx`, `p` indicating the string represents a player and the 10 `x`s are a series of numbers unique to that player.
 
